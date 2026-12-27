@@ -73,7 +73,7 @@ public class Konstanten : MonoBehaviour
     [Header("---- Reaktor ----")]
     [Space(10)]
 
-    public int max_leistung = 40; //in kWh
+    public int max_leistung = 40; //in kW
     public int max_laufzeit = 10; //in Jahre
 
 
