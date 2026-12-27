@@ -30,6 +30,7 @@ Im Unty-Hub:
 5. Jetzt kann Universal 3D (URP) als Template ausgewählt werden.
 
 Im **Unity-Editor**:
+
 Sobald das neue Fenster des **Unity-Editors** erscheint, stellen Sie sicher, dass in der Mitte oben des Bildschirmes ein Play-Knopf neben zwei vertikalen Strichen zu sehen ist. Falls ein Quadrat mit blauem Hintergrund und zwei vertikale Striche zu sehen sind, bitte einmal das Quadrat drücken. Jetzt befindet sich der Editor nicht mehr im Play-Mode. Wenn dies nicht gemacht wird, werden Änderungen nicht gespeichert!
 
 1. Im **Unity-Editor** angekommen, lohnt es sich zuerst am oberen Bildschirmrand unter "Assets --> Create --> Folder" einen neuen Ordner namens "Skripte" zu erstellen. 
@@ -45,8 +46,9 @@ Sobald das neue Fenster des **Unity-Editors** erscheint, stellen Sie sicher, das
 6. Die Voreinstellung sollten bereits eingestellt sein.
 
 7. Bevor man loslegen kann, muss man noch das "Directional Light" am linken Bildschirmrand beim "Inspector" am rechten Bildschirmrand dem Skript "Umweltbedingungen" unter "Sun" per Drag-and-Drop einfügen.
-(Das leere Gameobject auswählen, danach mit der Maus über das "Directional Light" fahren und die linke Maustaste gedrückt halten)
-(Jetzt die Maus über das Feld "Sun: None" im Skript "Umweltbedingungen" ziehen und loslassen.)
+
+    1. (Das leere Gameobject auswählen, danach mit der Maus über das "Directional Light" fahren und die linke Maustaste gedrückt halten)
+    2. (Jetzt die Maus über das Feld "Sun: None" im Skript "Umweltbedingungen" ziehen und loslassen.)
         
 8. Falls keine Lichtquelle vorhanden ist, kann man unter GameObject --> Lights --> Directional Light ein neues erstellen.
 
