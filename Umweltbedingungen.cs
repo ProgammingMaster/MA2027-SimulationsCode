@@ -47,24 +47,4 @@ public class Umweltbedingungen : MonoBehaviour
             }
         }
     }
-
-    public void CalculateTemperature()//Formel von ChatGPT
-    {
-        if(isAboveTerrain){
-            sunlight = Mathf.Max(0f, Mathf.Sin(N.x * Mathf.Deg2Rad));
-        } else{
-            sunlight = 0f;
-        }
-
-        equilibriumTemp = Mathf.Max(ks.minimumTemp, 
-            Mathf.Pow(
-            ((ks.solarIntensity * 1000f) * (1f - ks.surfaceAlbedo) * sunlight) 
-            / 
-            (ks.emissivity * ks.stefanBoltzmannKonstante)
-            , 0.25f));
-
-        dt = ks.zeiteinheitsverschieber * 3600;
-
-        temperature += (equilibriumTemp - temperature) * (1f - Mathf.Exp(-ks.tempAdjust * dt));
-    }
 }
